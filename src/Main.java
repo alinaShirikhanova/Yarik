@@ -15,7 +15,13 @@ class Main {
 //        System.out.println(3 + 3);
 //        System.out.println(3 - 3);
 //        System.out.println(3 * 3);
-        System.out.println(4.0 / 3);
-//        System.out.println(10 % 3);
+        System.out.println(-4 / (3 + 4));
+        System.out.println(10 % 3);
+        System.out.println("Возраст: " + 30);
+        System.out.println("Возраст: " + (10 + 5));
+
+
+
+
     }
 }
