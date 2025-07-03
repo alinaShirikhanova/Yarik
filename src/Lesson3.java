@@ -37,16 +37,7 @@ public class Lesson3 {
 //        long l = 5;
 //        int s = 12;
 //        long res = l + s;
-
-
-
-
-
-
-
-
-
-
-
+        int A = 017;        // Восьмеричное
+        System.out.println(A);
     }
 }
