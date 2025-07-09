@@ -16,10 +16,5 @@ public class Lesson4 {
         int candies = scanner.nextInt();
 
         System.out.println(candies / students);
-
-
-
-
-
     }
 }
