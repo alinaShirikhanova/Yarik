@@ -26,14 +26,63 @@ public class Lesson5 {
 //
 //        System.out.println(d);
 
-        float f = 123456789123456789.0f; // 6-7 значащих цифр
-        System.out.println(f);
-        double d = 123456789123456789123456789.0;
-        System.out.println(d);
+//        float f = 123456789123456789.0f; // 6-7 значащих цифр
+//        System.out.println(f);
+//        double d = 123456789123456789123456789.0;
+//        System.out.println(d);
+//        Character - символ
+//        char c = 'A';
+//        char b = 'B';
+//        System.out.println(c + "" + b);
 
 
+//        char a = 'A';
+//        System.out.println(a);
+//        System.out.println(a + a);
+
+//        char c = 2000;
+//        System.out.println(c);
+//        int n = 'W';
+//        System.out.println(n);
 
 
+//        for (int i = 0; i < 65000; i++) {
+//            System.out.println((char) i);
+//        }
+//        char a = 12;
+//        int b = 'D';
+//        System.out.println(a);
+//        System.out.println(b);
 
+//        int a = 10;
+//        int b = 5;
+//        a = a + b;
+//        a += 8;
+//        a -= 10;
+//        a *= 2;
+//        a /= 10;
+//        a %= 2;
+
+//        a = a + 1;
+//        a += 1;
+//инкремент
+//        a++;
+//        System.out.println(a++);
+//        System.out.println(a);
+//        System.out.println(++a);
+        int a = 10;
+//        System.out.println(a++ + ++a - a++);
+//        постфиксный декремент
+        a--;
+        System.out.println(a);
+        System.out.println(--a);
+
+
+//        Пользователь вводит 2 числа - исходное число и на сколько уввеличить исходное
+        Scanner sc = new Scanner(System.in);
+//        int a = sc.nextInt();
+//        int b = sc.nextInt();
+//        a += b;
+//        System.out.println(a + b);
     }
 }
