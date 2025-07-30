@@ -9,8 +9,8 @@ public class Lesson7 {
         boolean isPrime = true;
 //
 //        if (!isPrime)
-
-        Scanner scanner = new Scanner(System.in);
+//
+//        Scanner scanner = new Scanner(System.in);
 
 //        int age = scanner.nextInt();
 //        boolean isAdult = age >= 18;
