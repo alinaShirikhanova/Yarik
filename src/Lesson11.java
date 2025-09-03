@@ -58,5 +58,6 @@ public class Lesson11 {
 //        Math.
 
         System.out.println((int) (Math.random() * 11));
+
     }
 }
