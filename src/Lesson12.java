@@ -54,10 +54,5 @@ public class Lesson12 {
 //        Float
 //        Character
 //        Boolean
-
-        while (true){
-            System.out.println("Привет");
-        }
-
     }
 }
